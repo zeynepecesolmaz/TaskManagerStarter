@@ -29,7 +29,8 @@ class TaskRepository {
     fun observeTasks(): Flow<List<Task>> {
         // TODO Q4-1: Return the task stream as a read-only Flow.
         // Hint: use _tasks.asStateFlow().
-        return flowOf(initialTasks)
+        fun observeTasks(): Flow<List<Task>> {
+            return _tasks.asStateFlow()
     }
 
     /**
@@ -39,6 +40,7 @@ class TaskRepository {
         // TODO Q3-1: Create a Task with a unique id and append it to _tasks.value.
         // Suggested description: "No description provided."
         // Do not replace the entire existing list.
+
     }
 
     /**
